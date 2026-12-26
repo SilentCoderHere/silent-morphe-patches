@@ -1,3 +1,9 @@
+## [1.1.1](https://github.com/SilentCoderHere/silent-morphe-patches/compare/v1.1.0...v1.1.1) (2026-12-26)
+
+### 🐛 Bug Fixes
+
+* remove unwanted apps ([ee9383b](https://github.com/SilentCoderHere/silent-morphe-patches/commit/ee9383b92ce7e48532b12436121bb37bb5a69988))
+
 ## [1.1.0](https://github.com/SilentCoderHere/silent-morphe-patches/compare/v1.0.0...v1.1.0) (2026-12-26)
 
 ### ✨ New Features
