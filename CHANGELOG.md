@@ -1,3 +1,9 @@
+## [1.1.0](https://github.com/SilentCoderHere/silent-morphe-patches/compare/v1.0.0...v1.1.0) (2026-12-26)
+
+### ✨ New Features
+
+* no prefix checker ([8c07c4e](https://github.com/SilentCoderHere/silent-morphe-patches/commit/8c07c4ef812a5c4b62dbec57982d6786a830e3cf))
+
 ## 1.0.0 (2026-12-26)
 
 ### 🐛 Bug Fixes
