@@ -8,9 +8,6 @@ import app.morphe.patcher.patch.stringOption
 // Element: a DOM node that is an XML tag, such as <uses-permission>.
 import org.w3c.dom.Element
 
-// Every accepted entry must start with this text.
-private const val PERMISSION_PREFIX = "android.permission."
-
 // Turns "a, b, c," into ["a", "b", "c"].
 private fun parsePermissions(input: String?): List<String> =
     input.orEmpty()               // null becomes "", so split() is safe.
@@ -37,10 +34,6 @@ val stripPermissionsPatch = resourcePatch(
         // and then shows an editable list instead of a plain text box.
         description = "Full permission names, separated by commas. " +
             "Example: android.permission.CAMERA, android.permission.RECORD_AUDIO",
-        // all { } is true for an empty list, so null and blank input are accepted.
-        validator = { value ->
-            parsePermissions(value).all { it.startsWith(PERMISSION_PREFIX) }
-        },
     )
 
     // execute runs while the APK is being patched.

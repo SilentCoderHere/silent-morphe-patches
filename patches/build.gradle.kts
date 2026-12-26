@@ -16,10 +16,10 @@ patches {
     // TODO: Update this section with your project details.
     about {
         name = "Silent Patches"
-        description = "Patches for apps I like"
+        description = "Learning how to build patches"
         source = "git@github.com:SilentCoderHere/silent-morphe-patches.git"
         author = "Silent Coder"
-        contact = "na"
+        contact = "silentcoder@tutamail.com"
         website = "na"
         license = "GPLv3"
     }
