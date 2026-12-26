@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-26T05:12:50",
-  "description": "## [1.1.1](https://github.com/SilentCoderHere/silent-morphe-patches/compare/v1.1.0...v1.1.1) (2026-12-26)\n\n### 🐛 Bug Fixes\n\n* remove unwanted apps ([ee9383b](https://github.com/SilentCoderHere/silent-morphe-patches/commit/ee9383b92ce7e48532b12436121bb37bb5a69988))",
-  "download_url": "https://github.com/SilentCoderHere/silent-morphe-patches/releases/download/v1.1.1/patches-1.1.1.mpp",
+  "created_at": "2026-12-26T09:24:04",
+  "description": "## [1.2.0-dev.1](https://github.com/SilentCoderHere/silent-morphe-patches/compare/v1.1.1...v1.2.0-dev.1) (2026-12-26)\n\n### ✨ New Features\n\n* change app name ([d09b36e](https://github.com/SilentCoderHere/silent-morphe-patches/commit/d09b36e05845a3db0f1f0e0f9705d2d1403d0283))\n* change package name ([a6d85f0](https://github.com/SilentCoderHere/silent-morphe-patches/commit/a6d85f067558cfc073e06a9d56c17663a993b270))",
+  "download_url": "https://github.com/SilentCoderHere/silent-morphe-patches/releases/download/v1.2.0-dev.1/patches-1.2.0-dev.1.mpp",
   "signature_download_url": "",
-  "version": "1.1.1"
+  "version": "1.2.0-dev.1"
 }
