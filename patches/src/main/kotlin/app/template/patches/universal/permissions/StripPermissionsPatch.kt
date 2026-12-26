@@ -11,7 +11,7 @@ import org.w3c.dom.Element
 // Every accepted entry must start with this text.
 private const val PERMISSION_PREFIX = "android.permission."
 
-// Turns "a, b,, c," into ["a", "b", "c"].
+// Turns "a, b, c," into ["a", "b", "c"].
 private fun parsePermissions(input: String?): List<String> =
     input.orEmpty()               // null becomes "", so split() is safe.
         .split(",")               // Cut the text at every comma.
