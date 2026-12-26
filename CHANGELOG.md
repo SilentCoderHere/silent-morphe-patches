@@ -1,3 +1,10 @@
+## [1.2.0](https://github.com/SilentCoderHere/silent-morphe-patches/compare/v1.1.1...v1.2.0) (2026-12-26)
+
+### ✨ New Features
+
+* change app name ([d09b36e](https://github.com/SilentCoderHere/silent-morphe-patches/commit/d09b36e05845a3db0f1f0e0f9705d2d1403d0283))
+* change package name ([a6d85f0](https://github.com/SilentCoderHere/silent-morphe-patches/commit/a6d85f067558cfc073e06a9d56c17663a993b270))
+
 ## [1.2.0-dev.1](https://github.com/SilentCoderHere/silent-morphe-patches/compare/v1.1.1...v1.2.0-dev.1) (2026-12-26)
 
 ### ✨ New Features
