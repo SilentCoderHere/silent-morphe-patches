@@ -1,71 +1,43 @@
-package app.template.patches.universal.permissions
+package app.template.patches.universal
 
 import app.morphe.patcher.patch.resourcePatch
-import app.morphe.patcher.patch.stringListOption
-import app.morphe.patcher.patch.OptionPreset
+import app.morphe.patcher.patch.stringOption
 import org.w3c.dom.Element
+
+private fun parsePermissions(input: String?): List<String> =
+    input.orEmpty()
+        .split(",")
+        .map { it.trim() }
+        .filter { it.isNotEmpty() }
 
 @Suppress("unused", "DEPRECATION")
 val stripPermissionsPatch = resourcePatch(
     name = "Strip permissions",
-    description = "Removes the permissions you select from AndroidManifest.xml. " +
+    description = "Removes the permissions you enter from AndroidManifest.xml. " +
         "May cause crashes.",
     default = false,
 ) {
-    val internetAndAdsPresets = listOf(
-        OptionPreset(
-            label = "Internet (full network access)",
-            value = listOf("android.permission.INTERNET"),
-        ),
-        OptionPreset(
-            label = "Access network state",
-            value = listOf("android.permission.ACCESS_NETWORK_STATE"),
-        ),
-        OptionPreset(
-            label = "Access Wi-Fi state",
-            value = listOf("android.permission.ACCESS_WIFI_STATE"),
-        ),
-        OptionPreset(
-            label = "Change network state",
-            value = listOf("android.permission.CHANGE_NETWORK_STATE"),
-        ),
-        OptionPreset(
-            label = "Change Wi-Fi state",
-            value = listOf("android.permission.CHANGE_WIFI_STATE"),
-        ),
-        OptionPreset(
-            label = "Access local network",
-            value = listOf("android.permission.ACCESS_LOCAL_NETWORK"),
-        ),
-        OptionPreset(
-            label = "Change Wi-Fi multicast state",
-            value = listOf("android.permission.CHANGE_WIFI_MULTICAST_STATE"),
-        ),
-        OptionPreset(
-            label = "Advertising ID (Android 13+)",
-            value = listOf("com.google.android.gms.permission.AD_ID"),
-        ),
-    )
-
-    val permissionsToRemove by stringListOption(
+    val permissionsToRemove by stringOption(
         key = "permissionsToRemove",
         title = "Permissions to remove",
-        description = "Select one or more internet / advertising permissions " +
-            "to strip from the manifest, or type additional permission names " +
-            "manually.",
-        default = emptyList(),
-        presets = internetAndAdsPresets,
-        allowCustom = true,
+        description = "Enter permission names separated by commas. " +
+            "Suggested internet / ads permissions: " +
+            "android.permission.INTERNET, " +
+            "android.permission.ACCESS_NETWORK_STATE, " +
+            "android.permission.ACCESS_WIFI_STATE, " +
+            "android.permission.CHANGE_NETWORK_STATE, " +
+            "android.permission.CHANGE_WIFI_STATE, " +
+            "android.permission.ACCESS_LOCAL_NETWORK, " +
+            "android.permission.CHANGE_WIFI_MULTICAST_STATE, " +
+            "com.google.android.gms.permission.AD_ID",
+        default = "",
     )
 
     execute {
-        val targets = permissionsToRemove
-            .map { it.trim() }
-            .filter { it.isNotEmpty() }
-            .toSet()
+        val targets = parsePermissions(permissionsToRemove).toSet()
 
         if (targets.isEmpty()) {
-            println("Strip Permissions: No permissions selected, skipping")
+            println("Strip Permissions: No permissions entered, skipping")
             return@execute
         }
 
