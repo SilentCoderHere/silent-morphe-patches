@@ -1,3 +1,13 @@
+## [1.3.0](https://github.com/SilentCoderHere/silent-morphe-patches/compare/v1.2.0...v1.3.0) (2026-12-27)
+
+### ✨ New Features
+
+* preset permissions ([131baed](https://github.com/SilentCoderHere/silent-morphe-patches/commit/131baed1b95dcd057ce6d3f6641235971851480f))
+
+### 🐛 Bug Fixes
+
+* error ([3a1ad52](https://github.com/SilentCoderHere/silent-morphe-patches/commit/3a1ad520f87940bfede0ad4fc7f2262f0bfc935b))
+
 ## [1.3.0-dev.1](https://github.com/SilentCoderHere/silent-morphe-patches/compare/v1.2.0...v1.3.0-dev.1) (2026-12-27)
 
 ### ✨ New Features
